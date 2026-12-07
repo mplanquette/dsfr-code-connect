@@ -99,6 +99,12 @@ function resolveValue(value, parentValues) {
  */
 export function resolveNode(spec, parentValues, index, childValues = {}, swapOverrides = {}) {
   if (spec.kind === 'TEXT') return { kind: 'TEXT', name: spec.name, text: spec.text }
+  if (spec.kind === 'FRAME') {
+    const frameChildren = (spec.children ?? []).filter((child) => whenMatches(child.when, parentValues)).map((child) =>
+      resolveNode({ ...child, values: { ...child.values, ...childValues[child.name] } }, parentValues, index, childValues),
+    )
+    return { kind: 'FRAME', name: spec.name, children: frameChildren }
+  }
   const group = spec.template ? index.get(spec.template) : undefined
   if (spec.template && !group) throw new Error(`fixtures : enfant « ${spec.name} » référence une clé inconnue (${spec.template})`)
 
@@ -112,7 +118,8 @@ export function resolveNode(spec, parentValues, index, childValues = {}, swapOve
   const childSpecs = spec.children ?? group?.children ?? []
   const children = childSpecs
     .filter((child) => whenMatches(child.when, values))
-    .map((child) => resolveNode({ ...child, values: { ...child.values, ...childValues[child.name] } }, values, index))
+    // Un cadre n'a pas de propriétés : les réglages de `variations` doivent atteindre les atomes qu'il contient.
+    .map((child) => resolveNode({ ...child, values: { ...child.values, ...childValues[child.name] } }, values, index, child.kind === 'FRAME' ? childValues : undefined))
 
   const swaps = {}
   for (const [name, def] of Object.entries(properties)) {

@@ -78,7 +78,23 @@
           ],
           "default": "Default"
         }
-      }
+      },
+      "children": [
+        {
+          "kind": "INSTANCE",
+          "name": "Message de formulaire en erreur",
+          "when": { "Etat": ["Erreur"] },
+          "properties": { "Message": { "type": "TEXT", "sample": "Message d'erreur \"adresse\" & co" } }
+        },
+        {
+          "kind": "INSTANCE",
+          "name": "Alerte",
+          "when": { "Etat": ["Valide"] },
+          "children": [
+            { "kind": "TEXT", "name": "Description", "text": "Votre inscription a bien été prise en compte." }
+          ]
+        }
+      ]
     }
   ]
 }

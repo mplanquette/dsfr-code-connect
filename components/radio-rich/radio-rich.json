@@ -56,7 +56,28 @@
           ],
           "default": "Default"
         }
-      }
+      },
+      "children": [
+        {
+          "kind": "FRAME",
+          "name": "Radio",
+          "children": [
+            {
+              "kind": "INSTANCE",
+              "name": "⚙️ Varier les propriétés - Libellé",
+              "properties": {
+                "Libellé": { "type": "TEXT", "sample": "Libellé bouton radio" },
+                "Texte de description additionnel": { "type": "TEXT", "sample": "Aide avec \"guillemets\" & 'apostrophes'" },
+                "Description additionnel": { "type": "BOOLEAN" }
+              }
+            }
+          ]
+        }
+      ],
+      "variations": [
+        { "label": "sans description", "childValues": { "⚙️ Varier les propriétés - Libellé": { "Description additionnel": false } } },
+        { "label": "avec description", "childValues": { "⚙️ Varier les propriétés - Libellé": { "Description additionnel": true } } }
+      ]
     },
     {
       "nodeId": "14738:205727",
@@ -89,7 +110,48 @@
           ],
           "default": "False"
         }
-      }
+      },
+      "children": [
+        {
+          "kind": "INSTANCE",
+          "name": "⚙️ Varier les propriétés - Légende",
+          "properties": {
+            "Légende": { "type": "TEXT", "sample": "Légende du groupe" },
+            "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de la légende" },
+            "Description additionnel": { "type": "BOOLEAN" }
+          }
+        },
+        {
+          "kind": "FRAME",
+          "name": "👁️ Masquer si besoin - Liste de boutons radio",
+          "children": [
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio riche 1", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "True" }, "Pictogramme": { "type": "BOOLEAN", "default": true } }, "children": [{ "kind": "FRAME", "name": "Radio", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Première option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }] },
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio riche 2", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" }, "Pictogramme": { "type": "BOOLEAN", "default": true } }, "children": [{ "kind": "FRAME", "name": "Radio", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Deuxième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN", "default": true } } }] }] },
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio riche 3", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" }, "Pictogramme": { "type": "BOOLEAN", "default": false } }, "children": [{ "kind": "FRAME", "name": "Radio", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Troisième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }] },
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio riche 4", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" }, "Pictogramme": { "type": "BOOLEAN", "default": true } }, "children": [{ "kind": "FRAME", "name": "Radio", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Quatrième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }] },
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio riche 5", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" }, "Pictogramme": { "type": "BOOLEAN", "default": true } }, "children": [{ "kind": "FRAME", "name": "Radio", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Cinquième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }] },
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio riche 6", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" }, "Pictogramme": { "type": "BOOLEAN", "default": true } }, "children": [{ "kind": "FRAME", "name": "Radio", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Sixième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }] },
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio riche 7", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" }, "Pictogramme": { "type": "BOOLEAN", "default": true } }, "children": [{ "kind": "FRAME", "name": "Radio", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Septième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }] },
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio riche 8", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" }, "Pictogramme": { "type": "BOOLEAN", "default": true } }, "children": [{ "kind": "FRAME", "name": "Radio", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Huitième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }] }
+          ]
+        },
+        {
+          "kind": "INSTANCE",
+          "name": "Thème clair / Éléments / Message de formulaire / Erreur",
+          "when": { "État": ["Erreur"] },
+          "properties": { "Message": { "type": "TEXT", "sample": "Message d'erreur du groupe" } }
+        },
+        {
+          "kind": "INSTANCE",
+          "name": "Thème clair / Éléments /  Message de formulaire / Valide",
+          "when": { "État": ["Valide"] },
+          "properties": { "Message": { "type": "TEXT", "sample": "Message de validation du groupe" } }
+        }
+      ],
+      "variations": [
+        { "label": "légende sans description", "childValues": { "⚙️ Varier les propriétés - Légende": { "Description additionnel": false } } },
+        { "label": "légende avec description", "childValues": { "⚙️ Varier les propriétés - Légende": { "Description additionnel": true } } }
+      ]
     },
     {
       "nodeId": "14835:216167",
@@ -108,7 +170,16 @@
           ],
           "default": "True"
         }
-      }
+      },
+      "children": [
+        {
+          "kind": "INSTANCE",
+          "name": "⚙️ Varier les propriétés - Titre de section",
+          "properties": { "Titre de section": { "type": "TEXT", "sample": "Titre de section" } }
+        },
+        { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio riches - Groupe 1", "template": "<FIGMA_BOUTON_RADIO_RICHE__BOUTON_RADIO_RICHE_GROUPE>", "values": { "Désactivé": "$parent.Désactivé" } },
+        { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio riches - Groupe 2", "template": "<FIGMA_BOUTON_RADIO_RICHE__BOUTON_RADIO_RICHE_GROUPE>", "values": { "Désactivé": "$parent.Désactivé" } }
+      ]
     }
   ]
 }

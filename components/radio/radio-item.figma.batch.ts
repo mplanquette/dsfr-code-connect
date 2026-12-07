@@ -8,9 +8,13 @@
 // Vue : vue-dsfr expose un DsfrRadioButton unitaire, mais sans message d'erreur/validation
 // (uniquement porté par DsfrRadioButtonSet) : comme côté Angular, on utilise DsfrRadioButtonSet
 // avec un seul élément dans `options`, afin de garder « Validation » bindable.
+// Le libellé et sa description sont lus dans l'atome « Libellé ».
+// Le design n'a pas d'atome message, d'où le texte générique selon « Validation ».
 import figma from 'figma'
+import { findAtom, readLabelAtom } from '../_shared/form'
 import { readEnum, readVariantFlag } from '../_shared/read'
 import { renderFor } from '../_shared/stack'
+import { escapeAttribute, escapeJsString, escapeText } from '../_shared/text'
 
 const instance = figma.selectedInstance
 const { stack } = figma.batch as { stack: string }
@@ -20,8 +24,11 @@ const checked = readVariantFlag(instance, 'Coché')
 const disabled = readVariantFlag(instance, 'Désactivé')
 const validation = readEnum(instance, 'Validation', { Aucune: 'none', Valide: 'valid', Erreur: 'error' } as const)
 
+const { text: label, hint } = readLabelAtom(findAtom(instance, '⚙️ Varier les propriétés - Libellé'), 'Libellé', 'Libellé bouton radio')
+
 const rendered = renderFor(stack, {
   angular: () => {
+    const hintEntry = hint ? `, hint: '${escapeAttribute(escapeJsString(hint))}'` : ''
     const message = {
       none: '',
       valid: ` message="Texte de validation" messageSeverity="valid"`,
@@ -32,18 +39,19 @@ const rendered = renderFor(stack, {
       example: figma.code`<dsfr-form-radio
   name="radio"
   legend="Légende du champ"
-  [options]="[{ label: 'Libellé bouton radio', value: 'option-1' }]"${small ? ' [small]="true"' : ''}${checked ? ' value="option-1"' : ''}${disabled ? ' [disabled]="true"' : ''}${message}></dsfr-form-radio>`,
+  [options]="[{ label: '${escapeAttribute(escapeJsString(label))}'${hintEntry}, value: 'option-1' }]"${small ? ' [small]="true"' : ''}${checked ? ' value="option-1"' : ''}${disabled ? ' [disabled]="true"' : ''}${message}></dsfr-form-radio>`,
     }
   },
   html: () => {
     const stateClass = { none: '', valid: ' fr-fieldset--valid', error: ' fr-fieldset--error' }[validation]
+    const hintBlock = hint ? `\n        <span class="fr-hint-text">${escapeText(hint)}</span>\n      ` : ''
     return {
       example: figma.code`<fieldset class="fr-fieldset${stateClass}" id="radio" aria-labelledby="radio-legend">
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="radio-legend">Légende du champ</legend>
   <div class="fr-fieldset__element">
     <div class="fr-radio-group${small ? ' fr-radio-group--sm' : ''}">
       <input type="radio" id="radio-1" name="radio" value="option-1"${checked ? ' checked' : ''}${disabled ? ' disabled' : ''} />
-      <label class="fr-label" for="radio-1">Libellé bouton radio</label>
+      <label class="fr-label" for="radio-1">${escapeText(label)}${hintBlock}</label>
     </div>
   </div>
 </fieldset>`,
@@ -55,9 +63,10 @@ const rendered = renderFor(stack, {
       valid: ` state="success" stateRelatedMessage="Texte de validation"`,
       error: ` state="error" stateRelatedMessage="Texte d'erreur"`,
     }[validation]
+    const hintEntry = hint ? `, hintText: '${escapeJsString(hint)}'` : ''
     return {
       imports: ["import { RadioButtons } from '@codegouvfr/react-dsfr/RadioButtons'"],
-      example: figma.code`const options = [{ label: 'Libellé bouton radio', nativeInputProps: { value: 'option-1'${checked ? ', defaultChecked: true' : ''} } }];
+      example: figma.code`const options = [{ label: '${escapeJsString(label)}'${hintEntry}, nativeInputProps: { value: 'option-1'${checked ? ', defaultChecked: true' : ''} } }];
 
 <RadioButtons
   name="radio"
@@ -67,6 +76,7 @@ const rendered = renderFor(stack, {
     }
   },
   vue: () => {
+    const hintEntry = hint ? `, hint: '${escapeAttribute(escapeJsString(hint))}'` : ''
     const message = {
       none: '',
       valid: ` valid-message="Texte de validation"`,
@@ -77,7 +87,7 @@ const rendered = renderFor(stack, {
       example: figma.code`<DsfrRadioButtonSet
   name="radio"
   legend="Légende du champ"
-  :options="[{ label: 'Libellé bouton radio', value: 'option-1' }]"${small ? ' small' : ''}${checked ? ' model-value="option-1"' : ''}${disabled ? ' disabled' : ''}${message}
+  :options="[{ label: '${escapeAttribute(escapeJsString(label))}'${hintEntry}, value: 'option-1' }]"${small ? ' small' : ''}${checked ? ' model-value="option-1"' : ''}${disabled ? ' disabled' : ''}${message}
 />`,
     }
   },

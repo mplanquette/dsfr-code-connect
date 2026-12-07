@@ -192,7 +192,43 @@
           "options": ["False", "True"],
           "default": "True"
         }
-      }
+      },
+      "children": [
+        {
+          "kind": "INSTANCE",
+          "name": " ⚙️ Varier les propriétés - Légende",
+          "properties": {
+            "Légende": { "type": "TEXT", "sample": "Légende du groupe" },
+            "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de la légende" },
+            "Description additionnel": { "type": "BOOLEAN" }
+          }
+        },
+        {
+          "kind": "FRAME",
+          "name": "👁️ Masquer si besoin - Liste de champs",
+          "children": [
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Champ 1 ", "children": [{ "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Premier champ" } } }, { "kind": "INSTANCE", "name": "Message de formulaire", "properties": { "Message": { "type": "TEXT", "sample": "Message masqué du champ" } } }] },
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Champ 2 ", "children": [{ "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Deuxième champ" } } }] },
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Champ 3 ", "children": [{ "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Troisième champ" } } }] },
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Champ 4 ", "children": [{ "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Quatrième champ" } } }] },
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Champ 5 ", "children": [{ "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Cinquième champ" } } }] },
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Champ 6 ", "children": [{ "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Sixième champ" } } }] },
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Champ 7 ", "children": [{ "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Septième champ" } } }] },
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Champ 8 ", "children": [{ "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Huitième champ" } } }] }
+          ]
+        },
+        {
+          "kind": "INSTANCE",
+          "name": "Message de formulaire",
+          "properties": {
+            "Message": { "type": "TEXT", "sample": "Texte d'information" }
+          }
+        }
+      ],
+      "variations": [
+        { "label": "légende sans description", "childValues": { " ⚙️ Varier les propriétés - Légende": { "Description additionnel": false } } },
+        { "label": "légende avec description", "childValues": { " ⚙️ Varier les propriétés - Légende": { "Description additionnel": true } } }
+      ]
     },
     {
       "nodeId": "14823:199333",
@@ -213,7 +249,11 @@
           "options": ["True", "False"],
           "default": "True"
         }
-      }
+      },
+      "children": [
+        { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Champ de saisie - Groupe 1", "template": "<FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE>", "values": { "Désactivé": "$parent.Disable" } },
+        { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Champ de saisie - Groupe 2", "template": "<FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE>", "values": { "Désactivé": "$parent.Disable" } }
+      ]
     }
   ]
 }
