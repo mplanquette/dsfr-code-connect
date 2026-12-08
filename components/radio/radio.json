@@ -48,7 +48,22 @@
           ],
           "default": "Aucune"
         }
-      }
+      },
+      "children": [
+        {
+          "kind": "INSTANCE",
+          "name": "⚙️ Varier les propriétés - Libellé",
+          "properties": {
+            "Libellé": { "type": "TEXT", "sample": "Libellé bouton radio" },
+            "Texte de description additionnel": { "type": "TEXT", "sample": "Aide avec \"guillemets\" & 'apostrophes'" },
+            "Description additionnel": { "type": "BOOLEAN" }
+          }
+        }
+      ],
+      "variations": [
+        { "label": "sans description", "childValues": { "⚙️ Varier les propriétés - Libellé": { "Description additionnel": false } } },
+        { "label": "avec description", "childValues": { "⚙️ Varier les propriétés - Libellé": { "Description additionnel": true } } }
+      ]
     },
     {
       "nodeId": "314:25444",
@@ -89,7 +104,42 @@
           ],
           "default": "False"
         }
-      }
+      },
+      "children": [
+        {
+          "kind": "INSTANCE",
+          "name": "⚙️ Varier les propriétés - Légende",
+          "properties": {
+            "Légende": { "type": "TEXT", "sample": "Légende du groupe" },
+            "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de la légende" },
+            "Description additionnel": { "type": "BOOLEAN" }
+          }
+        },
+        {
+          "kind": "FRAME",
+          "name": "👁️ Masquer si besoin - Liste de boutons radio",
+          "children": [
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Radio 1", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "True" } }, "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Première option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] },
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Radio 2", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } }, "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Deuxième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN", "default": true } } }] },
+            { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Radio 3", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } }, "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Troisième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] },
+            { "kind": "INSTANCE", "when": { "Orientation": ["Vertical"] }, "name": "Thème clair / Bouton radio - Item", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } }, "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Label", "properties": { "Libellé": { "type": "TEXT", "sample": "Quatrième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] },
+            { "kind": "INSTANCE", "when": { "Orientation": ["Vertical"] }, "name": "Thème clair / Bouton radio - Item", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } }, "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Label", "properties": { "Libellé": { "type": "TEXT", "sample": "Cinquième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] },
+            { "kind": "INSTANCE", "when": { "Orientation": ["Vertical"] }, "name": "Thème clair / Bouton radio - Item", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } }, "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Label", "properties": { "Libellé": { "type": "TEXT", "sample": "Sixième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] },
+            { "kind": "INSTANCE", "when": { "Orientation": ["Vertical"] }, "name": "Thème clair / Bouton radio - Item", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } }, "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Label", "properties": { "Libellé": { "type": "TEXT", "sample": "Septième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] },
+            { "kind": "INSTANCE", "when": { "Orientation": ["Vertical"] }, "name": "Thème clair / Bouton radio - Item", "properties": { "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } }, "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Label", "properties": { "Libellé": { "type": "TEXT", "sample": "Huitième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }
+          ]
+        },
+        {
+          "kind": "INSTANCE",
+          "name": "⚙️ Varier les propriétés -  Message de formulaire",
+          "when": { "État": ["Valide", "Erreur"] },
+          "properties": { "Message": { "type": "TEXT", "sample": "Message du groupe" } }
+        }
+      ],
+      "variations": [
+        { "label": "légende sans description", "childValues": { "⚙️ Varier les propriétés - Légende": { "Description additionnel": false } } },
+        { "label": "légende avec description", "childValues": { "⚙️ Varier les propriétés - Légende": { "Description additionnel": true } } }
+      ]
     },
     {
       "nodeId": "14835:206001",
@@ -112,7 +162,11 @@
           ],
           "default": "True"
         }
-      }
+      },
+      "children": [
+        { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio - Groupe 1", "template": "<FIGMA_BOUTON_RADIO__BOUTON_RADIO_GROUPE>", "values": { "Désactivé": "$parent.Désactivé" } },
+        { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Bouton radio - Groupe 2", "template": "<FIGMA_BOUTON_RADIO__BOUTON_RADIO_GROUPE>", "values": { "Désactivé": "$parent.Désactivé" } }
+      ]
     }
   ]
 }

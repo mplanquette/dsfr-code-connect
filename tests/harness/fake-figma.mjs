@@ -107,6 +107,7 @@ function createInstanceHandle(node, runChild) {
     findInstance: (name) => children.find((c) => c.type === 'INSTANCE' && c.name === name) ?? { type: 'ERROR', message: `instance « ${name} » introuvable` },
     findText: (name) => children.find((c) => c.type === 'TEXT' && c.name === name) ?? { type: 'ERROR', message: `texte « ${name} » introuvable` },
     findConnectedInstances: (predicate) => children.filter((c) => c.type === 'INSTANCE' && c.hasCodeConnect() && predicate(c)),
+    findLayers: (predicate, opts) => allLayers(children, opts?.traverseInstances === true).filter(predicate),
     getInstanceSwap: (name) => {
       getDefinition(node, name, 'getInstanceSwap', ['INSTANCE_SWAP'])
       const swapped = node.swaps[name]
@@ -125,7 +126,22 @@ function createInstanceHandle(node, runChild) {
 
 function createChildHandle(node, runChild) {
   if (node.kind === 'TEXT') return { type: 'TEXT', name: node.name, textContent: node.text }
+  if (node.kind === 'FRAME') {
+    return { type: 'FRAME', name: node.name, children: node.children.map((child) => createChildHandle(child, runChild)) }
+  }
   return createInstanceHandle(node, runChild)
+}
+
+/**
+ * Calques descendants (instances et textes) : les cadres sont traversés sans être renvoyés, les
+ * instances imbriquées ne sont explorées qu'avec `traverseInstances`, comme dans le runtime Figma.
+ */
+function allLayers(nodes, traverseInstances) {
+  return nodes.flatMap((node) => {
+    if (node.type === 'FRAME') return allLayers(node.children, traverseInstances)
+    if (node.type === 'TEXT' || !traverseInstances) return [node]
+    return [node, ...allLayers(node.children, traverseInstances)]
+  })
 }
 
 /**

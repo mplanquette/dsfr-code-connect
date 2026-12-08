@@ -382,64 +382,244 @@
   hint="Aide avec &quot;guillemets&quot;" icon="fr-icon-search-line" [disabled]="true"
   message="Message d'exemple" messageSeverity="valid"></dsfr-form-input>
 
-=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False, légende sans description
 <dsfr-fieldset legend="Légende du groupe">
   <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
   <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
 </dsfr-fieldset>
 
-=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False, légende avec description
+<dsfr-fieldset legend="Légende du groupe" hint="Aide de la légende">
+  <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
+</dsfr-fieldset>
+
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True, légende sans description
 <dsfr-fieldset legend="Légende du groupe" [disabled]="true">
   <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
   <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
 </dsfr-fieldset>
 
-=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False
-<dsfr-fieldset legend="Légende du groupe" messageSeverity="error">
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True, légende avec description
+<dsfr-fieldset legend="Légende du groupe" hint="Aide de la légende" [disabled]="true">
   <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
   <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
 </dsfr-fieldset>
 
-=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True
-<dsfr-fieldset legend="Légende du groupe" [disabled]="true" messageSeverity="error">
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False, légende sans description
+<dsfr-fieldset legend="Légende du groupe" message="Texte d'information" messageSeverity="error">
   <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
   <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
 </dsfr-fieldset>
 
-=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False
-<dsfr-fieldset legend="Légende du groupe" messageSeverity="valid">
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False, légende avec description
+<dsfr-fieldset legend="Légende du groupe" hint="Aide de la légende" message="Texte d'information" messageSeverity="error">
   <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
   <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
 </dsfr-fieldset>
 
-=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True
-<dsfr-fieldset legend="Légende du groupe" [disabled]="true" messageSeverity="valid">
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True, légende sans description
+<dsfr-fieldset legend="Légende du groupe" [disabled]="true" message="Texte d'information" messageSeverity="error">
   <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
   <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
 </dsfr-fieldset>
 
-=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True, légende avec description
+<dsfr-fieldset legend="Légende du groupe" hint="Aide de la légende" [disabled]="true" message="Texte d'information" messageSeverity="error">
+  <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
+</dsfr-fieldset>
+
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False, légende sans description
+<dsfr-fieldset legend="Légende du groupe" message="Texte d'information" messageSeverity="valid">
+  <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
+</dsfr-fieldset>
+
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False, légende avec description
+<dsfr-fieldset legend="Légende du groupe" hint="Aide de la légende" message="Texte d'information" messageSeverity="valid">
+  <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
+</dsfr-fieldset>
+
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True, légende sans description
+<dsfr-fieldset legend="Légende du groupe" [disabled]="true" message="Texte d'information" messageSeverity="valid">
+  <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
+</dsfr-fieldset>
+
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True, légende avec description
+<dsfr-fieldset legend="Légende du groupe" hint="Aide de la légende" [disabled]="true" message="Texte d'information" messageSeverity="valid">
+  <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
+</dsfr-fieldset>
+
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False, légende sans description
 <dsfr-fieldset legend="Légende du groupe">
   <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
   <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
 </dsfr-fieldset>
 
-=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False, légende avec description
+<dsfr-fieldset legend="Légende du groupe" hint="Aide de la légende">
+  <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
+</dsfr-fieldset>
+
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True, légende sans description
 <dsfr-fieldset legend="Légende du groupe" [disabled]="true">
   <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
   <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
+</dsfr-fieldset>
+
+=== angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True, légende avec description
+<dsfr-fieldset legend="Légende du groupe" hint="Aide de la légende" [disabled]="true">
+  <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-3"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-4"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-5"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-6"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Septième champ" name="input-7"></dsfr-form-input>
+  <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-8"></dsfr-form-input>
 </dsfr-fieldset>
 
 === angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_SECTION> | Disable=True
 <dsfr-fieldset legend="Titre de section" [disabled]="true">
-  <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
-  <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-fieldset *fieldsetElement legend="Légende du groupe">
+    <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1-1"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-1-2"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-1-3"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-1-4"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-1-5"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-1-6"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Septième champ" name="input-1-7"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-1-8"></dsfr-form-input>
+  </dsfr-fieldset>
+  <dsfr-fieldset *fieldsetElement legend="Légende du groupe">
+    <dsfr-form-input *fieldsetElement label="Premier champ" name="input-2-1"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2-2"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-2-3"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-2-4"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-2-5"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-2-6"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Septième champ" name="input-2-7"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-2-8"></dsfr-form-input>
+  </dsfr-fieldset>
 </dsfr-fieldset>
 
 === angular | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_SECTION> | Disable=False
 <dsfr-fieldset legend="Titre de section">
-  <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1"></dsfr-form-input>
-  <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2"></dsfr-form-input>
+  <dsfr-fieldset *fieldsetElement legend="Légende du groupe">
+    <dsfr-form-input *fieldsetElement label="Premier champ" name="input-1-1"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-1-2"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-1-3"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-1-4"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-1-5"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-1-6"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Septième champ" name="input-1-7"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-1-8"></dsfr-form-input>
+  </dsfr-fieldset>
+  <dsfr-fieldset *fieldsetElement legend="Légende du groupe">
+    <dsfr-form-input *fieldsetElement label="Premier champ" name="input-2-1"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Deuxième champ" name="input-2-2"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Troisième champ" name="input-2-3"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Quatrième champ" name="input-2-4"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Cinquième champ" name="input-2-5"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Sixième champ" name="input-2-6"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Septième champ" name="input-2-7"></dsfr-form-input>
+    <dsfr-form-input *fieldsetElement label="Huitième champ" name="input-2-8"></dsfr-form-input>
+  </dsfr-fieldset>
 </dsfr-fieldset>
 
 === html | <FIGMA_CHAMP_DE_SAISIE__ELEMENTS_CHAMP_DE_SAISIE> | Icône=false, Texte Area=False, Désactivé=False, État=Défaut, icône non connectée
@@ -954,8 +1134,8 @@
   </div>
 </div>
 
-=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False
-<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend">
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False, légende sans description
+<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div class="fr-fieldset__element">
     <div class="fr-input-group">
@@ -969,10 +1149,103 @@
       <input class="fr-input" type="text" id="input-2" name="input-2" />
     </div>
   </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
 </fieldset>
 
-=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True
-<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend">
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False, légende avec description
+<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-1">Premier champ</label>
+      <input class="fr-input" type="text" id="input-1" name="input-1" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-2">Deuxième champ</label>
+      <input class="fr-input" type="text" id="input-2" name="input-2" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
+</fieldset>
+
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True, légende sans description
+<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div class="fr-fieldset__element">
     <div class="fr-input-group">
@@ -986,10 +1259,103 @@
       <input class="fr-input" type="text" id="input-2" name="input-2" disabled />
     </div>
   </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" disabled />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
 </fieldset>
 
-=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False
-<fieldset class="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend">
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True, légende avec description
+<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-1">Premier champ</label>
+      <input class="fr-input" type="text" id="input-1" name="input-1" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-2">Deuxième champ</label>
+      <input class="fr-input" type="text" id="input-2" name="input-2" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" disabled />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
+</fieldset>
+
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False, légende sans description
+<fieldset class="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div class="fr-fieldset__element">
     <div class="fr-input-group">
@@ -1003,10 +1369,107 @@
       <input class="fr-input" type="text" id="input-2" name="input-2" />
     </div>
   </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p class="fr-message fr-message--error">Texte d'information</p>
+  </div>
 </fieldset>
 
-=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True
-<fieldset class="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend">
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False, légende avec description
+<fieldset class="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-1">Premier champ</label>
+      <input class="fr-input" type="text" id="input-1" name="input-1" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-2">Deuxième champ</label>
+      <input class="fr-input" type="text" id="input-2" name="input-2" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p class="fr-message fr-message--error">Texte d'information</p>
+  </div>
+</fieldset>
+
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True, légende sans description
+<fieldset class="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div class="fr-fieldset__element">
     <div class="fr-input-group">
@@ -1020,10 +1483,107 @@
       <input class="fr-input" type="text" id="input-2" name="input-2" disabled />
     </div>
   </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" disabled />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p class="fr-message fr-message--error">Texte d'information</p>
+  </div>
 </fieldset>
 
-=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False
-<fieldset class="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend">
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True, légende avec description
+<fieldset class="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-1">Premier champ</label>
+      <input class="fr-input" type="text" id="input-1" name="input-1" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-2">Deuxième champ</label>
+      <input class="fr-input" type="text" id="input-2" name="input-2" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" disabled />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p class="fr-message fr-message--error">Texte d'information</p>
+  </div>
+</fieldset>
+
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False, légende sans description
+<fieldset class="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div class="fr-fieldset__element">
     <div class="fr-input-group">
@@ -1037,10 +1597,107 @@
       <input class="fr-input" type="text" id="input-2" name="input-2" />
     </div>
   </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p class="fr-message fr-message--valid">Texte d'information</p>
+  </div>
 </fieldset>
 
-=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True
-<fieldset class="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend">
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False, légende avec description
+<fieldset class="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-1">Premier champ</label>
+      <input class="fr-input" type="text" id="input-1" name="input-1" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-2">Deuxième champ</label>
+      <input class="fr-input" type="text" id="input-2" name="input-2" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p class="fr-message fr-message--valid">Texte d'information</p>
+  </div>
+</fieldset>
+
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True, légende sans description
+<fieldset class="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div class="fr-fieldset__element">
     <div class="fr-input-group">
@@ -1054,10 +1711,107 @@
       <input class="fr-input" type="text" id="input-2" name="input-2" disabled />
     </div>
   </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" disabled />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p class="fr-message fr-message--valid">Texte d'information</p>
+  </div>
 </fieldset>
 
-=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False
-<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend">
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True, légende avec description
+<fieldset class="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-1">Premier champ</label>
+      <input class="fr-input" type="text" id="input-1" name="input-1" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-2">Deuxième champ</label>
+      <input class="fr-input" type="text" id="input-2" name="input-2" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" disabled />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p class="fr-message fr-message--valid">Texte d'information</p>
+  </div>
+</fieldset>
+
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False, légende sans description
+<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div class="fr-fieldset__element">
     <div class="fr-input-group">
@@ -1071,10 +1825,103 @@
       <input class="fr-input" type="text" id="input-2" name="input-2" />
     </div>
   </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
 </fieldset>
 
-=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True
-<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend">
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False, légende avec description
+<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-1">Premier champ</label>
+      <input class="fr-input" type="text" id="input-1" name="input-1" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-2">Deuxième champ</label>
+      <input class="fr-input" type="text" id="input-2" name="input-2" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
+</fieldset>
+
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True, légende sans description
+<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div class="fr-fieldset__element">
     <div class="fr-input-group">
@@ -1088,16 +1935,209 @@
       <input class="fr-input" type="text" id="input-2" name="input-2" disabled />
     </div>
   </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" disabled />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
+</fieldset>
+
+=== html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True, légende avec description
+<fieldset class="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-1">Premier champ</label>
+      <input class="fr-input" type="text" id="input-1" name="input-1" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-2">Deuxième champ</label>
+      <input class="fr-input" type="text" id="input-2" name="input-2" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-3">Troisième champ</label>
+      <input class="fr-input" type="text" id="input-3" name="input-3" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-4">Quatrième champ</label>
+      <input class="fr-input" type="text" id="input-4" name="input-4" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-5">Cinquième champ</label>
+      <input class="fr-input" type="text" id="input-5" name="input-5" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-6">Sixième champ</label>
+      <input class="fr-input" type="text" id="input-6" name="input-6" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-7">Septième champ</label>
+      <input class="fr-input" type="text" id="input-7" name="input-7" disabled />
+    </div>
+  </div>
+  <div class="fr-fieldset__element">
+    <div class="fr-input-group">
+      <label class="fr-label" for="input-8">Huitième champ</label>
+      <input class="fr-input" type="text" id="input-8" name="input-8" disabled />
+    </div>
+  </div>
+  <div class="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
 </fieldset>
 
 === html | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_SECTION> | Disable=True
-<fieldset class="fr-fieldset" id="input-section" aria-labelledby="input-section-legend">
+<fieldset class="fr-fieldset" id="input-section" aria-labelledby="input-section-legend" disabled>
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-legend">Titre de section</legend>
   <div class="fr-fieldset__element">
-    <div class="fr-input-group">
-      <label class="fr-label" for="input-1">Premier champ</label>
-      <input class="fr-input" type="text" id="input-1" name="input-1" disabled />
-    </div>
+    <fieldset class="fr-fieldset" id="input-section-group-1" aria-labelledby="input-section-group-1-legend">
+      <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-group-1-legend">Légende du groupe</legend>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-1">Premier champ</label>
+          <input class="fr-input" type="text" id="input-1-1" name="input-1-1" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-2">Deuxième champ</label>
+          <input class="fr-input" type="text" id="input-1-2" name="input-1-2" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-3">Troisième champ</label>
+          <input class="fr-input" type="text" id="input-1-3" name="input-1-3" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-4">Quatrième champ</label>
+          <input class="fr-input" type="text" id="input-1-4" name="input-1-4" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-5">Cinquième champ</label>
+          <input class="fr-input" type="text" id="input-1-5" name="input-1-5" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-6">Sixième champ</label>
+          <input class="fr-input" type="text" id="input-1-6" name="input-1-6" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-7">Septième champ</label>
+          <input class="fr-input" type="text" id="input-1-7" name="input-1-7" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-8">Huitième champ</label>
+          <input class="fr-input" type="text" id="input-1-8" name="input-1-8" />
+        </div>
+      </div>
+    </fieldset>
+  </div>
+  <div class="fr-fieldset__element">
+    <fieldset class="fr-fieldset" id="input-section-group-2" aria-labelledby="input-section-group-2-legend">
+      <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-group-2-legend">Légende du groupe</legend>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-1">Premier champ</label>
+          <input class="fr-input" type="text" id="input-2-1" name="input-2-1" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-2">Deuxième champ</label>
+          <input class="fr-input" type="text" id="input-2-2" name="input-2-2" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-3">Troisième champ</label>
+          <input class="fr-input" type="text" id="input-2-3" name="input-2-3" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-4">Quatrième champ</label>
+          <input class="fr-input" type="text" id="input-2-4" name="input-2-4" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-5">Cinquième champ</label>
+          <input class="fr-input" type="text" id="input-2-5" name="input-2-5" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-6">Sixième champ</label>
+          <input class="fr-input" type="text" id="input-2-6" name="input-2-6" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-7">Septième champ</label>
+          <input class="fr-input" type="text" id="input-2-7" name="input-2-7" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-8">Huitième champ</label>
+          <input class="fr-input" type="text" id="input-2-8" name="input-2-8" />
+        </div>
+      </div>
+    </fieldset>
   </div>
 </fieldset>
 
@@ -1105,10 +2145,110 @@
 <fieldset class="fr-fieldset" id="input-section" aria-labelledby="input-section-legend">
   <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-legend">Titre de section</legend>
   <div class="fr-fieldset__element">
-    <div class="fr-input-group">
-      <label class="fr-label" for="input-1">Premier champ</label>
-      <input class="fr-input" type="text" id="input-1" name="input-1" />
-    </div>
+    <fieldset class="fr-fieldset" id="input-section-group-1" aria-labelledby="input-section-group-1-legend">
+      <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-group-1-legend">Légende du groupe</legend>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-1">Premier champ</label>
+          <input class="fr-input" type="text" id="input-1-1" name="input-1-1" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-2">Deuxième champ</label>
+          <input class="fr-input" type="text" id="input-1-2" name="input-1-2" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-3">Troisième champ</label>
+          <input class="fr-input" type="text" id="input-1-3" name="input-1-3" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-4">Quatrième champ</label>
+          <input class="fr-input" type="text" id="input-1-4" name="input-1-4" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-5">Cinquième champ</label>
+          <input class="fr-input" type="text" id="input-1-5" name="input-1-5" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-6">Sixième champ</label>
+          <input class="fr-input" type="text" id="input-1-6" name="input-1-6" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-7">Septième champ</label>
+          <input class="fr-input" type="text" id="input-1-7" name="input-1-7" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-1-8">Huitième champ</label>
+          <input class="fr-input" type="text" id="input-1-8" name="input-1-8" />
+        </div>
+      </div>
+    </fieldset>
+  </div>
+  <div class="fr-fieldset__element">
+    <fieldset class="fr-fieldset" id="input-section-group-2" aria-labelledby="input-section-group-2-legend">
+      <legend class="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-group-2-legend">Légende du groupe</legend>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-1">Premier champ</label>
+          <input class="fr-input" type="text" id="input-2-1" name="input-2-1" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-2">Deuxième champ</label>
+          <input class="fr-input" type="text" id="input-2-2" name="input-2-2" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-3">Troisième champ</label>
+          <input class="fr-input" type="text" id="input-2-3" name="input-2-3" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-4">Quatrième champ</label>
+          <input class="fr-input" type="text" id="input-2-4" name="input-2-4" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-5">Cinquième champ</label>
+          <input class="fr-input" type="text" id="input-2-5" name="input-2-5" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-6">Sixième champ</label>
+          <input class="fr-input" type="text" id="input-2-6" name="input-2-6" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-7">Septième champ</label>
+          <input class="fr-input" type="text" id="input-2-7" name="input-2-7" />
+        </div>
+      </div>
+      <div class="fr-fieldset__element">
+        <div class="fr-input-group">
+          <label class="fr-label" for="input-2-8">Huitième champ</label>
+          <input class="fr-input" type="text" id="input-2-8" name="input-2-8" />
+        </div>
+      </div>
+    </fieldset>
   </div>
 </fieldset>
 
@@ -1544,8 +2684,8 @@
   stateRelatedMessage="Message d'exemple"
 />
 
-=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False
-<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend">
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False, légende sans description
+<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div className="fr-fieldset__element">
     <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} />
@@ -1553,10 +2693,61 @@
   <div className="fr-fieldset__element">
     <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} />
   </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
 </fieldset>
 
-=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True
-<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend">
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False, légende avec description
+<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div className="fr-fieldset__element">
+    <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
+</fieldset>
+
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True, légende sans description
+<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div className="fr-fieldset__element">
     <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} disabled />
@@ -1564,10 +2755,61 @@
   <div className="fr-fieldset__element">
     <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} disabled />
   </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} disabled />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
 </fieldset>
 
-=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False
-<fieldset className="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend">
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True, légende avec description
+<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div className="fr-fieldset__element">
+    <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} disabled />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
+</fieldset>
+
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False, légende sans description
+<fieldset className="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div className="fr-fieldset__element">
     <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} />
@@ -1575,10 +2817,65 @@
   <div className="fr-fieldset__element">
     <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} />
   </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p className="fr-message fr-message--error">Texte d'information</p>
+  </div>
 </fieldset>
 
-=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True
-<fieldset className="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend">
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False, légende avec description
+<fieldset className="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div className="fr-fieldset__element">
+    <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p className="fr-message fr-message--error">Texte d'information</p>
+  </div>
+</fieldset>
+
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True, légende sans description
+<fieldset className="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div className="fr-fieldset__element">
     <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} disabled />
@@ -1586,10 +2883,65 @@
   <div className="fr-fieldset__element">
     <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} disabled />
   </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} disabled />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p className="fr-message fr-message--error">Texte d'information</p>
+  </div>
 </fieldset>
 
-=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False
-<fieldset className="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend">
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True, légende avec description
+<fieldset className="fr-fieldset fr-fieldset--error" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div className="fr-fieldset__element">
+    <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} disabled />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p className="fr-message fr-message--error">Texte d'information</p>
+  </div>
+</fieldset>
+
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False, légende sans description
+<fieldset className="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div className="fr-fieldset__element">
     <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} />
@@ -1597,10 +2949,65 @@
   <div className="fr-fieldset__element">
     <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} />
   </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p className="fr-message fr-message--valid">Texte d'information</p>
+  </div>
 </fieldset>
 
-=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True
-<fieldset className="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend">
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False, légende avec description
+<fieldset className="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div className="fr-fieldset__element">
+    <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p className="fr-message fr-message--valid">Texte d'information</p>
+  </div>
+</fieldset>
+
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True, légende sans description
+<fieldset className="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div className="fr-fieldset__element">
     <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} disabled />
@@ -1608,10 +3015,65 @@
   <div className="fr-fieldset__element">
     <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} disabled />
   </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} disabled />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p className="fr-message fr-message--valid">Texte d'information</p>
+  </div>
 </fieldset>
 
-=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False
-<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend">
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True, légende avec description
+<fieldset className="fr-fieldset fr-fieldset--valid" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div className="fr-fieldset__element">
+    <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} disabled />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite">
+    <p className="fr-message fr-message--valid">Texte d'information</p>
+  </div>
+</fieldset>
+
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False, légende sans description
+<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div className="fr-fieldset__element">
     <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} />
@@ -1619,10 +3081,61 @@
   <div className="fr-fieldset__element">
     <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} />
   </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
 </fieldset>
 
-=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True
-<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend">
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False, légende avec description
+<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div className="fr-fieldset__element">
+    <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
+</fieldset>
+
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True, légende sans description
+<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
   <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe</legend>
   <div className="fr-fieldset__element">
     <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} disabled />
@@ -1630,13 +3143,119 @@
   <div className="fr-fieldset__element">
     <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} disabled />
   </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} disabled />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
+</fieldset>
+
+=== react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True, légende avec description
+<fieldset className="fr-fieldset" id="input-group" aria-labelledby="input-group-legend input-group-messages">
+  <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-group-legend">Légende du groupe
+    <span class="fr-hint-text">Aide de la légende</span>
+  </legend>
+  <div className="fr-fieldset__element">
+    <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Troisième champ" nativeInputProps={{ name: 'input-3' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Quatrième champ" nativeInputProps={{ name: 'input-4' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Cinquième champ" nativeInputProps={{ name: 'input-5' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Sixième champ" nativeInputProps={{ name: 'input-6' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Septième champ" nativeInputProps={{ name: 'input-7' }} disabled />
+  </div>
+  <div className="fr-fieldset__element">
+    <Input label="Huitième champ" nativeInputProps={{ name: 'input-8' }} disabled />
+  </div>
+  <div className="fr-messages-group" id="input-group-messages" aria-live="polite"></div>
 </fieldset>
 
 === react | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_SECTION> | Disable=True
-<fieldset className="fr-fieldset" id="input-section" aria-labelledby="input-section-legend">
+<fieldset className="fr-fieldset" id="input-section" aria-labelledby="input-section-legend" disabled>
   <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-legend">Titre de section</legend>
   <div className="fr-fieldset__element">
-    <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} disabled />
+    <fieldset className="fr-fieldset" id="input-section-group-1" aria-labelledby="input-section-group-1-legend">
+      <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-group-1-legend">Légende du groupe</legend>
+      <div className="fr-fieldset__element">
+        <Input label="Premier champ" nativeInputProps={{ name: 'input-1-1' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Deuxième champ" nativeInputProps={{ name: 'input-1-2' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Troisième champ" nativeInputProps={{ name: 'input-1-3' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Quatrième champ" nativeInputProps={{ name: 'input-1-4' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Cinquième champ" nativeInputProps={{ name: 'input-1-5' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Sixième champ" nativeInputProps={{ name: 'input-1-6' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Septième champ" nativeInputProps={{ name: 'input-1-7' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Huitième champ" nativeInputProps={{ name: 'input-1-8' }} />
+      </div>
+    </fieldset>
+  </div>
+  <div className="fr-fieldset__element">
+    <fieldset className="fr-fieldset" id="input-section-group-2" aria-labelledby="input-section-group-2-legend">
+      <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-group-2-legend">Légende du groupe</legend>
+      <div className="fr-fieldset__element">
+        <Input label="Premier champ" nativeInputProps={{ name: 'input-2-1' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2-2' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Troisième champ" nativeInputProps={{ name: 'input-2-3' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Quatrième champ" nativeInputProps={{ name: 'input-2-4' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Cinquième champ" nativeInputProps={{ name: 'input-2-5' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Sixième champ" nativeInputProps={{ name: 'input-2-6' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Septième champ" nativeInputProps={{ name: 'input-2-7' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Huitième champ" nativeInputProps={{ name: 'input-2-8' }} />
+      </div>
+    </fieldset>
   </div>
 </fieldset>
 
@@ -1644,7 +3263,62 @@
 <fieldset className="fr-fieldset" id="input-section" aria-labelledby="input-section-legend">
   <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-legend">Titre de section</legend>
   <div className="fr-fieldset__element">
-    <Input label="Premier champ" nativeInputProps={{ name: 'input-1' }} />
+    <fieldset className="fr-fieldset" id="input-section-group-1" aria-labelledby="input-section-group-1-legend">
+      <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-group-1-legend">Légende du groupe</legend>
+      <div className="fr-fieldset__element">
+        <Input label="Premier champ" nativeInputProps={{ name: 'input-1-1' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Deuxième champ" nativeInputProps={{ name: 'input-1-2' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Troisième champ" nativeInputProps={{ name: 'input-1-3' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Quatrième champ" nativeInputProps={{ name: 'input-1-4' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Cinquième champ" nativeInputProps={{ name: 'input-1-5' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Sixième champ" nativeInputProps={{ name: 'input-1-6' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Septième champ" nativeInputProps={{ name: 'input-1-7' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Huitième champ" nativeInputProps={{ name: 'input-1-8' }} />
+      </div>
+    </fieldset>
+  </div>
+  <div className="fr-fieldset__element">
+    <fieldset className="fr-fieldset" id="input-section-group-2" aria-labelledby="input-section-group-2-legend">
+      <legend className="fr-fieldset__legend fr-fieldset__legend--regular" id="input-section-group-2-legend">Légende du groupe</legend>
+      <div className="fr-fieldset__element">
+        <Input label="Premier champ" nativeInputProps={{ name: 'input-2-1' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Deuxième champ" nativeInputProps={{ name: 'input-2-2' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Troisième champ" nativeInputProps={{ name: 'input-2-3' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Quatrième champ" nativeInputProps={{ name: 'input-2-4' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Cinquième champ" nativeInputProps={{ name: 'input-2-5' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Sixième champ" nativeInputProps={{ name: 'input-2-6' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Septième champ" nativeInputProps={{ name: 'input-2-7' }} />
+      </div>
+      <div className="fr-fieldset__element">
+        <Input label="Huitième champ" nativeInputProps={{ name: 'input-2-8' }} />
+      </div>
+    </fieldset>
   </div>
 </fieldset>
 
@@ -2084,62 +3758,266 @@
   valid-message="Message d'exemple"
 />
 
-=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False, légende sans description
 <DsfrFieldset legend="Légende du groupe">
   <DsfrInput label="Premier champ" name="input-1" />
   <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
 </DsfrFieldset>
 
-=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=False, légende avec description
+<DsfrFieldset legend="Légende du groupe" hint="Aide de la légende">
+  <DsfrInput label="Premier champ" name="input-1" />
+  <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+</DsfrFieldset>
+
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True, légende sans description
 <DsfrFieldset legend="Légende du groupe" disabled>
   <DsfrInput label="Premier champ" name="input-1" />
   <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
 </DsfrFieldset>
 
-=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Défaut, Désactivé=True, légende avec description
+<DsfrFieldset legend="Légende du groupe" hint="Aide de la légende" disabled>
+  <DsfrInput label="Premier champ" name="input-1" />
+  <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+</DsfrFieldset>
+
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False, légende sans description
 <DsfrFieldset legend="Légende du groupe" class="fr-fieldset--error">
   <DsfrInput label="Premier champ" name="input-1" />
   <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+  <div class="fr-messages-group" aria-live="polite">
+    <p class="fr-message fr-message--error">Texte d'information</p>
+  </div>
 </DsfrFieldset>
 
-=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=False, légende avec description
+<DsfrFieldset legend="Légende du groupe" hint="Aide de la légende" class="fr-fieldset--error">
+  <DsfrInput label="Premier champ" name="input-1" />
+  <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+  <div class="fr-messages-group" aria-live="polite">
+    <p class="fr-message fr-message--error">Texte d'information</p>
+  </div>
+</DsfrFieldset>
+
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True, légende sans description
 <DsfrFieldset legend="Légende du groupe" disabled class="fr-fieldset--error">
   <DsfrInput label="Premier champ" name="input-1" />
   <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+  <div class="fr-messages-group" aria-live="polite">
+    <p class="fr-message fr-message--error">Texte d'information</p>
+  </div>
 </DsfrFieldset>
 
-=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Erreur, Désactivé=True, légende avec description
+<DsfrFieldset legend="Légende du groupe" hint="Aide de la légende" disabled class="fr-fieldset--error">
+  <DsfrInput label="Premier champ" name="input-1" />
+  <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+  <div class="fr-messages-group" aria-live="polite">
+    <p class="fr-message fr-message--error">Texte d'information</p>
+  </div>
+</DsfrFieldset>
+
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False, légende sans description
 <DsfrFieldset legend="Légende du groupe" class="fr-fieldset--valid">
   <DsfrInput label="Premier champ" name="input-1" />
   <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+  <div class="fr-messages-group" aria-live="polite">
+    <p class="fr-message fr-message--valid">Texte d'information</p>
+  </div>
 </DsfrFieldset>
 
-=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=False, légende avec description
+<DsfrFieldset legend="Légende du groupe" hint="Aide de la légende" class="fr-fieldset--valid">
+  <DsfrInput label="Premier champ" name="input-1" />
+  <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+  <div class="fr-messages-group" aria-live="polite">
+    <p class="fr-message fr-message--valid">Texte d'information</p>
+  </div>
+</DsfrFieldset>
+
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True, légende sans description
 <DsfrFieldset legend="Légende du groupe" disabled class="fr-fieldset--valid">
   <DsfrInput label="Premier champ" name="input-1" />
   <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+  <div class="fr-messages-group" aria-live="polite">
+    <p class="fr-message fr-message--valid">Texte d'information</p>
+  </div>
 </DsfrFieldset>
 
-=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Valide, Désactivé=True, légende avec description
+<DsfrFieldset legend="Légende du groupe" hint="Aide de la légende" disabled class="fr-fieldset--valid">
+  <DsfrInput label="Premier champ" name="input-1" />
+  <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+  <div class="fr-messages-group" aria-live="polite">
+    <p class="fr-message fr-message--valid">Texte d'information</p>
+  </div>
+</DsfrFieldset>
+
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False, légende sans description
 <DsfrFieldset legend="Légende du groupe">
   <DsfrInput label="Premier champ" name="input-1" />
   <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
 </DsfrFieldset>
 
-=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=False, légende avec description
+<DsfrFieldset legend="Légende du groupe" hint="Aide de la légende">
+  <DsfrInput label="Premier champ" name="input-1" />
+  <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+</DsfrFieldset>
+
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True, légende sans description
 <DsfrFieldset legend="Légende du groupe" disabled>
   <DsfrInput label="Premier champ" name="input-1" />
   <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
+</DsfrFieldset>
+
+=== vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_GROUPE> | État=Rempli, Désactivé=True, légende avec description
+<DsfrFieldset legend="Légende du groupe" hint="Aide de la légende" disabled>
+  <DsfrInput label="Premier champ" name="input-1" />
+  <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrInput label="Troisième champ" name="input-3" />
+  <DsfrInput label="Quatrième champ" name="input-4" />
+  <DsfrInput label="Cinquième champ" name="input-5" />
+  <DsfrInput label="Sixième champ" name="input-6" />
+  <DsfrInput label="Septième champ" name="input-7" />
+  <DsfrInput label="Huitième champ" name="input-8" />
 </DsfrFieldset>
 
 === vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_SECTION> | Disable=True
 <DsfrFieldset legend="Titre de section" disabled>
-  <DsfrInput label="Premier champ" name="input-1" />
-  <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrFieldset legend="Légende du groupe">
+    <DsfrInput label="Premier champ" name="input-1-1" />
+    <DsfrInput label="Deuxième champ" name="input-1-2" />
+    <DsfrInput label="Troisième champ" name="input-1-3" />
+    <DsfrInput label="Quatrième champ" name="input-1-4" />
+    <DsfrInput label="Cinquième champ" name="input-1-5" />
+    <DsfrInput label="Sixième champ" name="input-1-6" />
+    <DsfrInput label="Septième champ" name="input-1-7" />
+    <DsfrInput label="Huitième champ" name="input-1-8" />
+  </DsfrFieldset>
+  <DsfrFieldset legend="Légende du groupe">
+    <DsfrInput label="Premier champ" name="input-2-1" />
+    <DsfrInput label="Deuxième champ" name="input-2-2" />
+    <DsfrInput label="Troisième champ" name="input-2-3" />
+    <DsfrInput label="Quatrième champ" name="input-2-4" />
+    <DsfrInput label="Cinquième champ" name="input-2-5" />
+    <DsfrInput label="Sixième champ" name="input-2-6" />
+    <DsfrInput label="Septième champ" name="input-2-7" />
+    <DsfrInput label="Huitième champ" name="input-2-8" />
+  </DsfrFieldset>
 </DsfrFieldset>
 
 === vue | <FIGMA_CHAMP_DE_SAISIE__CHAMP_DE_SAISIE_SECTION> | Disable=False
 <DsfrFieldset legend="Titre de section">
-  <DsfrInput label="Premier champ" name="input-1" />
-  <DsfrInput label="Deuxième champ" name="input-2" />
+  <DsfrFieldset legend="Légende du groupe">
+    <DsfrInput label="Premier champ" name="input-1-1" />
+    <DsfrInput label="Deuxième champ" name="input-1-2" />
+    <DsfrInput label="Troisième champ" name="input-1-3" />
+    <DsfrInput label="Quatrième champ" name="input-1-4" />
+    <DsfrInput label="Cinquième champ" name="input-1-5" />
+    <DsfrInput label="Sixième champ" name="input-1-6" />
+    <DsfrInput label="Septième champ" name="input-1-7" />
+    <DsfrInput label="Huitième champ" name="input-1-8" />
+  </DsfrFieldset>
+  <DsfrFieldset legend="Légende du groupe">
+    <DsfrInput label="Premier champ" name="input-2-1" />
+    <DsfrInput label="Deuxième champ" name="input-2-2" />
+    <DsfrInput label="Troisième champ" name="input-2-3" />
+    <DsfrInput label="Quatrième champ" name="input-2-4" />
+    <DsfrInput label="Cinquième champ" name="input-2-5" />
+    <DsfrInput label="Sixième champ" name="input-2-6" />
+    <DsfrInput label="Septième champ" name="input-2-7" />
+    <DsfrInput label="Huitième champ" name="input-2-8" />
+  </DsfrFieldset>
 </DsfrFieldset>

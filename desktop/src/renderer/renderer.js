@@ -242,7 +242,7 @@
     if (!state.parsedOk) return;
     const stacks = [...state.selectedStacks].join(', ');
     const ok = await confirm(
-      `Ceci va publier le catalogue vers Figma Dev Mode pour : ${stacks}. C'est visible immédiatement par toute personne ayant accès au fichier Figma. Continuer ?`,
+      `Ceci va publier le catalogue vers Figma Dev Mode pour : ${stacks}. C'est visible immédiatement par toute personne ayant accès au fichier Figma. Les modifications de components/ ont-elles été relues par une personne technique ? Continuer ?`,
     );
     if (!ok) return;
 

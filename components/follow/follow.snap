@@ -86,19 +86,19 @@
 <dsfr-form-email label="Adresse email" name="email"></dsfr-form-email>
 
 === angular | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_DESKTOP> | Etat=Valide
-<dsfr-form-email label="Adresse email" name="email" messageSeverity="valid" message="Texte de validation"></dsfr-form-email>
+<dsfr-alert message="Votre inscription a bien été prise en compte." severity="success" alertSize="SM"></dsfr-alert>
 
 === angular | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_DESKTOP> | Etat=Erreur
-<dsfr-form-email label="Adresse email" name="email" messageSeverity="error" message="Texte d'erreur"></dsfr-form-email>
+<dsfr-form-email label="Adresse email" name="email" messageSeverity="error" message="Message d'erreur &quot;adresse&quot; &amp; co"></dsfr-form-email>
 
 === angular | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Default
 <dsfr-form-email label="Adresse email" name="email"></dsfr-form-email>
 
 === angular | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Valide
-<dsfr-form-email label="Adresse email" name="email" messageSeverity="valid" message="Texte de validation"></dsfr-form-email>
+<dsfr-alert message="Votre inscription a bien été prise en compte." severity="success" alertSize="SM"></dsfr-alert>
 
 === angular | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Erreur
-<dsfr-form-email label="Adresse email" name="email" messageSeverity="error" message="Texte d'erreur"></dsfr-form-email>
+<dsfr-form-email label="Adresse email" name="email" messageSeverity="error" message="Message d'erreur &quot;adresse&quot; &amp; co"></dsfr-form-email>
 
 === html | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__DESKTOP> | Description=false, Newsletter=Formulaire
 <div class="fr-follow">
@@ -131,7 +131,7 @@
       </div>
       <div>
         <ul class="fr-btns-group fr-btns-group--inline-md">
-          <li><button type="button" class="fr-btn">S'abonner</button></li>
+          <li><button type="button" class="fr-btn">S’abonner à l'info</button></li>
         </ul>
       </div>
     </div>
@@ -186,7 +186,7 @@
       </div>
       <div>
         <ul class="fr-btns-group fr-btns-group--inline-md">
-          <li><button type="button" class="fr-btn">S'abonner</button></li>
+          <li><button type="button" class="fr-btn">S’abonner à l'info</button></li>
         </ul>
       </div>
     </div>
@@ -241,7 +241,7 @@
       </div>
       <div>
         <ul class="fr-btns-group fr-btns-group--inline-md">
-          <li><button type="button" class="fr-btn">S'abonner</button></li>
+          <li><button type="button" class="fr-btn">S’abonner à l'info</button></li>
         </ul>
       </div>
     </div>
@@ -296,7 +296,7 @@
       </div>
       <div>
         <ul class="fr-btns-group fr-btns-group--inline-md">
-          <li><button type="button" class="fr-btn">S'abonner</button></li>
+          <li><button type="button" class="fr-btn">S’abonner à l'info</button></li>
         </ul>
       </div>
     </div>
@@ -327,17 +327,15 @@
 </div>
 
 === html | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_DESKTOP> | Etat=Valide
-<div class="fr-input-group fr-input-group--valid">
-  <label class="fr-label" for="newsletter-email">Adresse email</label>
-  <input class="fr-input" type="email" id="newsletter-email" name="newsletter-email" />
-  <p class="fr-message fr-message--valid">Texte de validation</p>
+<div class="fr-alert fr-alert--success fr-alert--sm">
+  <p>Votre inscription a bien été prise en compte.</p>
 </div>
 
 === html | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_DESKTOP> | Etat=Erreur
 <div class="fr-input-group fr-input-group--error">
   <label class="fr-label" for="newsletter-email">Adresse email</label>
   <input class="fr-input" type="email" id="newsletter-email" name="newsletter-email" />
-  <p class="fr-message fr-message--error">Texte d'erreur</p>
+  <p class="fr-message fr-message--error">Message d'erreur "adresse" &amp; co</p>
 </div>
 
 === html | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Default
@@ -347,17 +345,15 @@
 </div>
 
 === html | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Valide
-<div class="fr-input-group fr-input-group--valid">
-  <label class="fr-label" for="newsletter-email">Adresse email</label>
-  <input class="fr-input" type="email" id="newsletter-email" name="newsletter-email" />
-  <p class="fr-message fr-message--valid">Texte de validation</p>
+<div class="fr-alert fr-alert--success fr-alert--sm">
+  <p>Votre inscription a bien été prise en compte.</p>
 </div>
 
 === html | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Erreur
 <div class="fr-input-group fr-input-group--error">
   <label class="fr-label" for="newsletter-email">Adresse email</label>
   <input class="fr-input" type="email" id="newsletter-email" name="newsletter-email" />
-  <p class="fr-message fr-message--error">Texte d'erreur</p>
+  <p class="fr-message fr-message--error">Message d'erreur "adresse" &amp; co</p>
 </div>
 
 === react | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__DESKTOP> | Description=false, Newsletter=Formulaire
@@ -384,7 +380,7 @@ const social = {
 === react | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__DESKTOP> | Description=false, Newsletter=Bouton seul
 const newsletter = {
   desc: 'Texte de description.',
-  buttonProps: { linkProps: { href: '/abonnement' }, children: "S'abonner" }
+  buttonProps: { linkProps: { href: '/abonnement' }, children: 'S’abonner à l\'info' }
 };
 const social = {
   buttons: [
@@ -434,7 +430,7 @@ const social = {
 === react | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__DESKTOP> | Description=true, Newsletter=Bouton seul
 const newsletter = {
   desc: 'Texte de description.',
-  buttonProps: { linkProps: { href: '/abonnement' }, children: "S'abonner" }
+  buttonProps: { linkProps: { href: '/abonnement' }, children: 'S’abonner à l\'info' }
 };
 const social = {
   buttons: [
@@ -484,7 +480,7 @@ const social = {
 === react | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__MOBILE> | Description=false, Newsletter=Bouton seul
 const newsletter = {
   desc: 'Texte de description.',
-  buttonProps: { linkProps: { href: '/abonnement' }, children: "S'abonner" }
+  buttonProps: { linkProps: { href: '/abonnement' }, children: 'S’abonner à l\'info' }
 };
 const social = {
   buttons: [
@@ -534,7 +530,7 @@ const social = {
 === react | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__MOBILE> | Description=true, Newsletter=Bouton seul
 const newsletter = {
   desc: 'Texte de description.',
-  buttonProps: { linkProps: { href: '/abonnement' }, children: "S'abonner" }
+  buttonProps: { linkProps: { href: '/abonnement' }, children: 'S’abonner à l\'info' }
 };
 const social = {
   buttons: [
@@ -566,18 +562,14 @@ const social = {
   nativeInputProps={{ type: 'email', name: 'email' }} />
 
 === react | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_DESKTOP> | Etat=Valide
-<Input
-  label="Adresse email"
-  nativeInputProps={{ type: 'email', name: 'email' }}
-  state="success"
-  stateRelatedMessage="Texte de validation" />
+<Alert severity="success" small description="Votre inscription a bien été prise en compte." />
 
 === react | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_DESKTOP> | Etat=Erreur
 <Input
   label="Adresse email"
   nativeInputProps={{ type: 'email', name: 'email' }}
   state="error"
-  stateRelatedMessage="Texte d'erreur" />
+  stateRelatedMessage="Message d'erreur &quot;adresse&quot; &amp; co" />
 
 === react | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Default
 <Input
@@ -585,18 +577,14 @@ const social = {
   nativeInputProps={{ type: 'email', name: 'email' }} />
 
 === react | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Valide
-<Input
-  label="Adresse email"
-  nativeInputProps={{ type: 'email', name: 'email' }}
-  state="success"
-  stateRelatedMessage="Texte de validation" />
+<Alert severity="success" small description="Votre inscription a bien été prise en compte." />
 
 === react | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Erreur
 <Input
   label="Adresse email"
   nativeInputProps={{ type: 'email', name: 'email' }}
   state="error"
-  stateRelatedMessage="Texte d'erreur" />
+  stateRelatedMessage="Message d'erreur &quot;adresse&quot; &amp; co" />
 
 === vue | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__DESKTOP> | Description=false, Newsletter=Formulaire
 <DsfrFollow id="follow" :newsletter-data="{ title: 'S\'abonner à notre lettre d\'information', description: 'Texte de description.' }"
@@ -710,16 +698,16 @@ const social = {
 <DsfrInputGroup label="Adresse email" type="email" v-model="email" />
 
 === vue | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_DESKTOP> | Etat=Valide
-<DsfrInputGroup label="Adresse email" type="email" v-model="email" valid-message="Texte de validation" />
+<DsfrAlert type="success" small description="Votre inscription a bien été prise en compte." />
 
 === vue | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_DESKTOP> | Etat=Erreur
-<DsfrInputGroup label="Adresse email" type="email" v-model="email" error-message="Texte d'erreur" />
+<DsfrInputGroup label="Adresse email" type="email" v-model="email" error-message="Message d'erreur &quot;adresse&quot; &amp; co" />
 
 === vue | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Default
 <DsfrInputGroup label="Adresse email" type="email" v-model="email" />
 
 === vue | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Valide
-<DsfrInputGroup label="Adresse email" type="email" v-model="email" valid-message="Texte de validation" />
+<DsfrAlert type="success" small description="Votre inscription a bien été prise en compte." />
 
 === vue | <FIGMA_LETTRE_D_INFORMATION_ET_RESEAUX_SOCIAUX__ELEMENT_FORMULAIRE_MOBILE> | Etat=Erreur
-<DsfrInputGroup label="Adresse email" type="email" v-model="email" error-message="Texte d'erreur" />
+<DsfrInputGroup label="Adresse email" type="email" v-model="email" error-message="Message d'erreur &quot;adresse&quot; &amp; co" />

@@ -61,7 +61,36 @@
           ],
           "default": "Aucune"
         }
-      }
+      },
+      "children": [
+        {
+          "kind": "FRAME",
+          "name": "Zone d'interaction",
+          "children": [
+            {
+              "kind": "INSTANCE",
+              "name": "⚙️ Varier les propriétés - Libellé",
+              "properties": {
+                "Libellé": { "type": "TEXT", "sample": "Libellé case à cocher" },
+                "Texte de description additionnel": { "type": "TEXT", "sample": "Aide avec \"guillemets\" & 'apostrophes'" },
+                "Description additionnel": { "type": "BOOLEAN" }
+              }
+            }
+          ]
+        },
+        {
+          "kind": "INSTANCE",
+          "name": "⚙️ Varier les propriétés - Message de formulaire",
+          "when": { "Validation": ["Valide", "Erreur"] },
+          "properties": {
+            "Message": { "type": "TEXT", "sample": "Message lu dans le design" }
+          }
+        }
+      ],
+      "variations": [
+        { "label": "sans description", "childValues": { "⚙️ Varier les propriétés - Libellé": { "Description additionnel": false } } },
+        { "label": "avec description", "childValues": { "⚙️ Varier les propriétés - Libellé": { "Description additionnel": true } } }
+      ]
     },
     {
       "nodeId": "338:984",
@@ -110,7 +139,42 @@
           ],
           "default": "False"
         }
-      }
+      },
+      "children": [
+        {
+          "kind": "INSTANCE",
+          "name": "⚙️ Varier les propriétés - Légende",
+          "properties": {
+            "Légende": { "type": "TEXT", "sample": "Légende du groupe" },
+            "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de la légende" },
+            "Description additionnel": { "type": "BOOLEAN" }
+          }
+        },
+        {
+          "kind": "FRAME",
+          "name": "👁️ Masquer si besoin - Liste de cases à cocher",
+          "children": [
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Case à cocher - Item 1", "children": [{ "kind": "FRAME", "name": "Zone d'interaction", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Première option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }, { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Message de formulaire", "properties": { "Message": { "type": "TEXT", "sample": "Message masqué de l'option" } } }] },
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Case à cocher - Item 2", "children": [{ "kind": "FRAME", "name": "Zone d'interaction", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Deuxième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN", "default": true } } }] }, { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Message de formulaire", "properties": { "Message": { "type": "TEXT", "sample": "Message masqué de l'option" } } }] },
+            { "kind": "INSTANCE", "name": " ⚙️ Varier les propriétés - Case à cocher - Item 3", "children": [{ "kind": "FRAME", "name": "Zone d'interaction", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Troisième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }, { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Message de formulaire", "properties": { "Message": { "type": "TEXT", "sample": "Message masqué de l'option" } } }] },
+            { "kind": "INSTANCE", "when": { "Orientation": ["Vertical"] }, "name": " ⚙️ Varier les propriétés - Case à cocher - Item 4", "children": [{ "kind": "FRAME", "name": "Zone d'interaction", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Quatrième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }, { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Message de formulaire", "properties": { "Message": { "type": "TEXT", "sample": "Message masqué de l'option" } } }] },
+            { "kind": "INSTANCE", "when": { "Orientation": ["Vertical"] }, "name": " ⚙️ Varier les propriétés - Case à cocher - Item 5", "children": [{ "kind": "FRAME", "name": "Zone d'interaction", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Cinquième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }, { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Message de formulaire", "properties": { "Message": { "type": "TEXT", "sample": "Message masqué de l'option" } } }] },
+            { "kind": "INSTANCE", "when": { "Orientation": ["Vertical"] }, "name": " ⚙️ Varier les propriétés - Case à cocher - Item 6", "children": [{ "kind": "FRAME", "name": "Zone d'interaction", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Sixième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }, { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Message de formulaire", "properties": { "Message": { "type": "TEXT", "sample": "Message masqué de l'option" } } }] },
+            { "kind": "INSTANCE", "when": { "Orientation": ["Vertical"] }, "name": " ⚙️ Varier les propriétés - Case à cocher - Item 7", "children": [{ "kind": "FRAME", "name": "Zone d'interaction", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Septième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }, { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Message de formulaire", "properties": { "Message": { "type": "TEXT", "sample": "Message masqué de l'option" } } }] },
+            { "kind": "INSTANCE", "when": { "Orientation": ["Vertical"] }, "name": " ⚙️ Varier les propriétés - Case à cocher - Item 8", "children": [{ "kind": "FRAME", "name": "Zone d'interaction", "children": [{ "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Libellé", "properties": { "Libellé": { "type": "TEXT", "sample": "Huitième option" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de l'option" }, "Description additionnel": { "type": "BOOLEAN" } } }] }, { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Message de formulaire", "properties": { "Message": { "type": "TEXT", "sample": "Message masqué de l'option" } } }] }
+          ]
+        },
+        {
+          "kind": "INSTANCE",
+          "name": "⚙️ Varier les propriétés - Message de formulaire",
+          "when": { "État": ["Valide", "Erreur"] },
+          "properties": { "Message": { "type": "TEXT", "sample": "Message du groupe" } }
+        }
+      ],
+      "variations": [
+        { "label": "légende sans description", "childValues": { "⚙️ Varier les propriétés - Légende": { "Description additionnel": false } } },
+        { "label": "légende avec description", "childValues": { "⚙️ Varier les propriétés - Légende": { "Description additionnel": true } } }
+      ]
     },
     {
       "nodeId": "14837:211503",
@@ -133,7 +197,11 @@
           ],
           "default": "True"
         }
-      }
+      },
+      "children": [
+        { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Case à cocher - Groupe 1", "template": "<FIGMA_CASE_A_COCHER__CASE_A_COCHER_GROUPE>", "values": { "Désactivé": "$parent.Désactivé" } },
+        { "kind": "INSTANCE", "name": "⚙️ Varier les propriétés - Case à cocher - Groupe 2", "template": "<FIGMA_CASE_A_COCHER__CASE_A_COCHER_GROUPE>", "values": { "Désactivé": "$parent.Désactivé" } }
+      ]
     }
   ]
 }

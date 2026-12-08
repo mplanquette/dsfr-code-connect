@@ -102,6 +102,13 @@
 
     <!-- Étape 5 : publication -->
     <section class="screen" id="screen-5" hidden>
+      <div class="fr-alert fr-alert--warning fr-alert--sm">
+        <p>
+          Les snippets publiés sont du code lu par des développeurs. Si le dossier
+          <code>components/</code> a été modifié, faites relire ces modifications par une personne
+          technique avant de publier.
+        </p>
+      </div>
       <button type="button" class="fr-btn" id="btn-parse">Parser (validation locale)</button>
       <p class="status" id="status-parse" role="status" aria-live="polite"></p>
       <button type="button" class="fr-btn" id="btn-publish" disabled>Publier vers Figma</button>

@@ -10,13 +10,27 @@
         "Statut": { "type": "BOOLEAN", "default": true },
         "Voir Texte d'aide": { "type": "BOOLEAN", "default": true },
         "Libellé": { "type": "TEXT", "sample": "Libellé" },
-        "Texte d'aide": { "type": "TEXT", "sample": "Texte d'aide" },
+        "Texte d'aide": { "type": "TEXT", "sample": "Aide avec \"guillemets\" & 'apostrophes'" },
         "Voir message": { "type": "BOOLEAN", "default": true, "vary": false },
         "Alignement": { "type": "VARIANT", "options": ["Droite", "Gauche"] },
         "Coché": { "type": "VARIANT", "options": ["False", "True"] },
         "État": { "type": "VARIANT", "options": ["Default", "Erreur", "Valide"] },
         "Désactivé": { "type": "VARIANT", "options": ["False", "True"] }
-      }
+      },
+      "children": [
+        {
+          "kind": "INSTANCE",
+          "name": "Thème clair / Éléments / Message de formulaire / Erreur",
+          "when": { "État": ["Erreur"] },
+          "properties": { "Message": { "type": "TEXT", "sample": "Message d'erreur de l'interrupteur" } }
+        },
+        {
+          "kind": "INSTANCE",
+          "name": "Thème clair / Éléments /  Message de formulaire / Valide",
+          "when": { "État": ["Valide"] },
+          "properties": { "Message": { "type": "TEXT", "sample": "Message de validation de l'interrupteur" } }
+        }
+      ]
     },
     {
       "nodeId": "536:47172",
@@ -27,7 +41,28 @@
         "Voir message": { "type": "BOOLEAN", "default": true, "vary": false },
         "Alignement": { "type": "VARIANT", "options": ["Gauche", "Droite"], "default": "Droite" },
         "État": { "type": "VARIANT", "options": ["Default", "Erreur", "Valide"] }
-      }
+      },
+      "children": [
+        { "kind": "INSTANCE", "name": "Thème clair / Éléments / Légende / Default", "when": { "État": ["Default"] }, "properties": { "Légende": { "type": "TEXT", "sample": "Légende du groupe" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de la légende" }, "Description additionnel": { "type": "BOOLEAN", "default": false } } },
+        { "kind": "INSTANCE", "name": "Thème clair / Éléments / Légende / Erreur", "when": { "État": ["Erreur"] }, "properties": { "Légende": { "type": "TEXT", "sample": "Légende du groupe" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de la légende" }, "Description additionnel": { "type": "BOOLEAN", "default": true } } },
+        { "kind": "INSTANCE", "name": "Thème clair / Éléments / Légende / Valide", "when": { "État": ["Valide"] }, "properties": { "Légende": { "type": "TEXT", "sample": "Légende du groupe" }, "Texte de description additionnel": { "type": "TEXT", "sample": "Aide de la légende" }, "Description additionnel": { "type": "BOOLEAN", "default": false } } },
+        {
+          "kind": "FRAME",
+          "name": "Groupe",
+          "children": [
+            { "kind": "INSTANCE", "name": "Thème clair / Item", "properties": { "Libellé": { "type": "TEXT", "sample": "Première option" }, "Texte d'aide": { "type": "TEXT", "sample": "Aide de l'option" }, "Voir Texte d'aide": { "type": "BOOLEAN", "default": false }, "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "True" } } },
+            { "kind": "INSTANCE", "name": "Thème clair / Item", "properties": { "Libellé": { "type": "TEXT", "sample": "Deuxième option" }, "Texte d'aide": { "type": "TEXT", "sample": "Aide de l'option" }, "Voir Texte d'aide": { "type": "BOOLEAN", "default": true }, "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } } },
+            { "kind": "INSTANCE", "name": "Thème clair / Item", "properties": { "Libellé": { "type": "TEXT", "sample": "Troisième option" }, "Texte d'aide": { "type": "TEXT", "sample": "Aide de l'option" }, "Voir Texte d'aide": { "type": "BOOLEAN", "default": false }, "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } } },
+            { "kind": "INSTANCE", "name": "Thème clair / Item", "properties": { "Libellé": { "type": "TEXT", "sample": "Quatrième option" }, "Texte d'aide": { "type": "TEXT", "sample": "Aide de l'option" }, "Voir Texte d'aide": { "type": "BOOLEAN", "default": false }, "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } } },
+            { "kind": "INSTANCE", "name": "Thème clair / Item", "properties": { "Libellé": { "type": "TEXT", "sample": "Cinquième option" }, "Texte d'aide": { "type": "TEXT", "sample": "Aide de l'option" }, "Voir Texte d'aide": { "type": "BOOLEAN", "default": false }, "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } } },
+            { "kind": "INSTANCE", "name": "Thème clair / Item", "properties": { "Libellé": { "type": "TEXT", "sample": "Sixième option" }, "Texte d'aide": { "type": "TEXT", "sample": "Aide de l'option" }, "Voir Texte d'aide": { "type": "BOOLEAN", "default": false }, "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } } },
+            { "kind": "INSTANCE", "name": "Thème clair / Item", "properties": { "Libellé": { "type": "TEXT", "sample": "Septième option" }, "Texte d'aide": { "type": "TEXT", "sample": "Aide de l'option" }, "Voir Texte d'aide": { "type": "BOOLEAN", "default": false }, "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } } },
+            { "kind": "INSTANCE", "name": "Thème clair / Item", "properties": { "Libellé": { "type": "TEXT", "sample": "Huitième option" }, "Texte d'aide": { "type": "TEXT", "sample": "Aide de l'option" }, "Voir Texte d'aide": { "type": "BOOLEAN", "default": false }, "Coché": { "type": "VARIANT", "options": ["False", "True"], "default": "False" } } }
+          ]
+        },
+        { "kind": "INSTANCE", "name": "Thème clair / Éléments / Message de formulaire / Erreur", "when": { "État": ["Erreur"] }, "properties": { "Message": { "type": "TEXT", "sample": "Message d'erreur du groupe" } } },
+        { "kind": "INSTANCE", "name": "Thème clair / Éléments /  Message de formulaire / Valide", "when": { "État": ["Valide"] }, "properties": { "Message": { "type": "TEXT", "sample": "Message de validation du groupe" } } }
+      ]
     }
   ]
 }
